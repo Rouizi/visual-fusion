@@ -1,0 +1,8 @@
+__pycache__/
+Yolov4/yolov4.weights
+data/video/images2/
+data/video/points2/
+data/video/images3/
+data/video/points3/
+data/video/images4/
+data/video/points4/
