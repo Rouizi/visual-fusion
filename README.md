@@ -1,6 +1,6 @@
 # Visual Fusion: Early & Late Fusion with LiDAR and Camera
 
-This repository contains hands-on projects from a **[Visual Fusion course](https://courses.thinkautonomous.ai/visual-fusion)**, exploring **early fusion** and **late fusion** techniques to combine **LiDAR point clouds** and **camera images** for obstacle detection.
+In this project I explore **early fusion** and **late fusion** techniques to combine **LiDAR point clouds** and **camera images** for obstacle detection.
 
 ---
 
